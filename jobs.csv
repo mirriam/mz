@@ -202,3 +202,75 @@ For more information's, please visit the following websites:
 Moçambique MCNet
 &
 About SGS | SGS",https://jobs.smartrecruiters.com/SGS/744000163997004-junior-software-developer,,
+Senior Software Developer - Technical Lead,Contract,"Honours degree or equivalent in Computer Science, Software Engineering, Information Systems or a related field.
+Relevant certifications in software architecture, cloud platforms, databases, DevOps or secure software development are an advantage.
+Experience
+Minimum 5 years of software-development experience, including demonstrable maintenance of classic ASP.NET and MySQL applications in production.
+Demonstrated experience providing technical leadership, conducting code reviews and mentoring developers.
+Hands-on production troubleshooting, secure development, release management and application deployment.
+Mandatory technical skills
+C, .NET Framework 4.6/4.8 (classic ASP.NET), ASP.NET MVC 5, Razor and ASP.NET Web API 2; REST APIs, JSON and JWT authentication.
+MySQL (advanced SQL, stored procedures, functions, triggers, query tuning, transactions and migration scripts); ADO.NET / MySql.Data.
+JavaScript, jQuery, HTML, CSS and Bootstrap; Visual Studio, NuGet and MSBuild.
+Windows Server, IIS / IIS Express, Git / GitHub, GitHub Actions or equivalent CI/CD; automated unit and integration tests.
+Desirable: Postman, OAuth 2.0, SMTP/SMS/payment integrations, PDF/QR generation and ClamAV.
+Professional proficiency in Portuguese and English is preferred.
+Screening (mandatory): evidence of maintaining a classic ASP.NET MVC / Web API application with MySQL stored procedures and IIS. Pass a practical exercise covering Cdebugging, SQL/routines, Git and deployment or rollback decisions. Modern .NET / ASP.NET Core experience alone is insufficient.",Entry Level,"Maputo, Maputo, Mozambique",Information Technology,2026-11-27,,"The Senior Software Developer - Technical Lead is reponsable to Lead the technical takeover, stabilisation, maintenance and evolution of membership-management system (MMS). Develop and troubleshoot its existing C/ ASP.NET MVC 5, Web API 2 and MySQL application, lead the development team and enable independent support, secure releases and knowledge transfer.
+Responsabilities
+Technical Leadership and Architecture
+Maintain the MMS architecture, coding standards and technical documentation.
+Translate business requirements into secure, scalable and supportable technical designs.
+Prioritise and implement MMS stabilisation, security fixes and controlled modernisation.
+Provide technical estimates, identify delivery risks and advise management on feasible implementation options.
+Software Development and Integration
+Develop and maintain MMS UI, API, MySQL routines and integrations.
+Produce clean, reusable and adequately tested code in accordance with approved standards.
+Review MySQL stored procedures, queries, schema, migration scripts and data integrity.
+Troubleshoot complex MMS production incidents across UI, API, IIS and MySQL.
+Code Quality and Repository Governance
+Manage GitHub branches, pull requests, code reviews, CI/CD and releases.
+Conduct peer reviews and ensure identified issues are resolved before release.
+Maintain traceability between requirements, code changes, tests, approvals and releases.
+Ensure secrets, credentials and sensitive information are not embedded in source code or repositories.
+Release and Production Readiness
+Manage DEV, UAT and production promotion on Windows/IIS, with approved deployment and rollback procedures.
+Confirm that security, testing, documentation, backup and operational-support requirements are satisfied before release.
+Lead supplier handover, including source, database routines, build instructions and runbooks; verify independent rebuild and deployment.
+Monitor recurring production issues and lead root-cause analysis and corrective action.
+Team Development and Collaboration
+Mentor the Junior Developer through code reviews, pairing and knowledge transfer.
+Report delivery risks and blockers promptly.
+Work with QA/Test resources to improve test coverage and defect prevention.
+Work with OrdEM users and process owners to implement approved requirements.
+Priority deliverables
+First six months: reproducible build and documented MMS baseline; priority security and stability fixes delivered.
+Private GitHub repository, review workflow and CI/CD implemented or verified.
+Architecture, database routines, dependencies and technical debt documented.
+Independent DEV/UAT operation and supplier handover validated, subject to access and complete artefacts.
+Controlled release, backup and rollback procedures demonstrated.
+By month 12: approved maintenance and enhancement backlog progressed; internal team able to support and release MMS independently, with documented residual risks.
+
+Honours degree or equivalent in Computer Science, Software Engineering, Information Systems or a related field.
+Relevant certifications in software architecture, cloud platforms, databases, DevOps or secure software development are an advantage.
+Experience
+Minimum 5 years of software-development experience, including demonstrable maintenance of classic ASP.NET and MySQL applications in production.
+Demonstrated experience providing technical leadership, conducting code reviews and mentoring developers.
+Hands-on production troubleshooting, secure development, release management and application deployment.
+Mandatory technical skills
+C, .NET Framework 4.6/4.8 (classic ASP.NET), ASP.NET MVC 5, Razor and ASP.NET Web API 2; REST APIs, JSON and JWT authentication.
+MySQL (advanced SQL, stored procedures, functions, triggers, query tuning, transactions and migration scripts); ADO.NET / MySql.Data.
+JavaScript, jQuery, HTML, CSS and Bootstrap; Visual Studio, NuGet and MSBuild.
+Windows Server, IIS / IIS Express, Git / GitHub, GitHub Actions or equivalent CI/CD; automated unit and integration tests.
+Desirable: Postman, OAuth 2.0, SMTP/SMS/payment integrations, PDF/QR generation and ClamAV.
+Professional proficiency in Portuguese and English is preferred.
+Screening (mandatory): evidence of maintaining a classic ASP.NET MVC / Web API application with MySQL stored procedures and IIS. Pass a practical exercise covering Cdebugging, SQL/routines, Git and deployment or rollback decisions. Modern .NET / ASP.NET Core experience alone is insufficient.",https://jobs.smartrecruiters.com/SGS/744000163997100-senior-software-developer-technical-lead?oga=true,,SGS,,Information Technology And Services,,,,,"SGS Technologies has more than 15 years' experience in the conception, design, implementation and operation of Customs management systems, online information delivery, tools for the production and distribution of international trade statistics, online payment solutions and integration with other systems.
+SGS Technologies representing by Mozambique, Ltd., afilliate (Société Générale de Surveillance) we are the world’s leading testing, inspection and certification company.We are recognized as the global benchmark for sustainability, quality and integrity. Our 98,000 employees operate a network of 2,650 offices and laboratories, working together to enable a better, safer and more interconnected world.
+We are looking for (
+1
+)
+Senior Software Developer - Technical Lead
+, under the terms of reference below.
+For more information's, please visit the following websites:
+Moçambique MCNet
+&
+About SGS | SGS",https://jobs.smartrecruiters.com/SGS/744000163997100-senior-software-developer-technical-lead,,
