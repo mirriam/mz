@@ -1,0 +1,55 @@
+Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Quality Assurance - Test Engineer,Contract,"Degree or diploma in Computer Science, Information Systems, Software Engineering or a related discipline, or equivalent relevant experience.
+ISTQB or another recognised software-testing certification is an advantage.
+Experience
+Minimum 2 years of practical testing experience with web applications, REST APIs and relational databases.
+Experience with functional, integration, regression, automated and user acceptance testing; defect management.
+Practical experience testing classic ASP.NET applications (MVC 5 / Web API 2 on .NET Framework 4.x) and MySQL-backed workflows.",Not Applicable,"Maputo, Maputo, Mozambique",Information Technology,2026-12-04,,"The Quality Assurance - Test Engineer is responsable for Independently test membership-management system (MMS). Validate its web interface, REST APIs and MySQL data; manage defects, regression tests and UAT evidence; and recommend whether each release is ready for production.
+Test Planning and Design
+Analyse MMS requirements and acceptance criteria, including business rules and permissions.
+Prepare risk-based test plans, test cases, test data and expected results.
+Maintain regression tests for registrations, approvals, trainee transitions, payments, invoices, receipts, cards, renewals and reports.
+Identify unclear or untestable requirements and raise them before development or release.
+Test Execution and Defect Management
+Execute functional, integration, API, regression and automated tests in DEV/UAT using synthetic or sanitised data.
+Record reproducible defects with evidence, severity and impact in GitHub Issues or the approved tracker.
+Track defects through correction, retesting and closure, maintaining an accurate defect register.
+Confirm that failed tests and unresolved high-impact defects are visible in release decisions.
+User Acceptance Testing
+Prepare MMS UAT scripts and acceptance criteria for critical workflows.
+Support authorised users in executing UAT and understanding expected outcomes.
+Collect and archive user-validation evidence, approvals, exceptions and outstanding actions.
+Ensure acceptance is based on documented results rather than informal confirmation.
+Release Quality Assurance
+Verify release scope, test evidence, approvals and rollback readiness.
+Prepare release-quality reports summarising coverage, results, open risks and recommendations.
+Support post-release validation and record production issues linked to the release.
+Recommend that a release be withheld where quality evidence or acceptance criteria are insufficient.
+Continuous Improvement and Collaboration
+Work with developers and business analysts to prevent defects and improve testability.
+Use MySQL queries and stored-procedure results to validate data, payments and reports; test REST APIs and JWT/role controls.
+Maintain automated smoke/regression tests, coverage metrics and evidence.
+Priority deliverables
+First six months: MMS test plan and risk-based coverage established.
+Reusable regression suite for critical workflows, APIs and data integrity; priority tests automated.
+UAT scripts, acceptance criteria and user evidence maintained.
+Defect register linked to fixes, retests and releases.
+Release-quality reports with test results, residual risks and go/no-go recommendations.
+By month 12: maintain regression coverage, automate agreed priority scenarios and provide acceptance evidence for every assigned release.
+
+Degree or diploma in Computer Science, Information Systems, Software Engineering or a related discipline, or equivalent relevant experience.
+ISTQB or another recognised software-testing certification is an advantage.
+Experience
+Minimum 2 years of practical testing experience with web applications, REST APIs and relational databases.
+Experience with functional, integration, regression, automated and user acceptance testing; defect management.
+Practical experience testing classic ASP.NET applications (MVC 5 / Web API 2 on .NET Framework 4.x) and MySQL-backed workflows.",https://jobs.smartrecruiters.com/SGS/744000165198869-quality-assurance-test-engineer?oga=true,,SGS,,Information Technology And Services,,,,,"SGS Technologies has more than 15 years' experience in the conception, design, implementation and operation of Customs management systems, online information delivery, tools for the production and distribution of international trade statistics, online payment solutions and integration with other systems.
+SGS Technologies representing by Mozambique, Ltd., afilliate (Société Générale de Surveillance) we are the world’s leading testing, inspection and certification company.We are recognized as the global benchmark for sustainability, quality and integrity. Our 98,000 employees operate a network of 2,650 offices and laboratories, working together to enable a better, safer and more interconnected world.
+We are looking for (
+1
+)
+Quality Assurance - Test Engineer
+, under the terms of reference below.
+For more information's, please visit the following websites:
+Moçambique MCNet
+&
+About SGS | SGS",https://jobs.smartrecruiters.com/SGS/744000165198869-quality-assurance-test-engineer,,
