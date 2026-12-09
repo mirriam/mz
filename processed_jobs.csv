@@ -585,3 +585,118 @@ Strategic planning and execution in compliance programs.
 Excellent organizational, communication, and documentation skills.
 Leadership and stakeholder engagement.
 Strong understanding of ISO standards and continual improvement processes.",employer_application_page,,"The Senior Service Design Officer is responsible for coordinating requirement gathering, analyzing, and documenting business and system requirements to support the development, enhancement, and optimization of products…"
+f593f0bbc5bbc823,posted,2026-12-09T21:53:03.333211,2982,https://mozambique.mimusjobs.com/job/junior-software-developer-643c743d2b6ff4a0/,Junior Software Developer,Contract,"Degree or diploma in Computer Science, Software Engineering, Information Systems, Computing or a related field.
+Evidence of practical coding ability through academic, internship, personal or professional projects.
+Experience
+Minimum 1 year of practical software-development experience (including relevant internships) using classic ASP.NET and MySQL.
+Evidence of developing or maintaining a working web application using the mandatory technologies below.
+Mandatory technical skills
+Professional proficiency in Portuguese; working English is an advantage.
+C, .NET Framework 4.6/4.8 (classic ASP.NET), ASP.NET MVC 5, Razor, ASP.NET Web API 2, REST APIs, JSON and working knowledge of JWT.
+MySQL: SQL joins, CRUD, transactions and ability to read and modify stored procedures; ADO.NET / MySql.Data.
+JavaScript, jQuery, HTML, CSS, Bootstrap; Visual Studio, NuGet, basic MSBuild and IIS / IIS Express.
+Git / GitHub (branches, commits and pull requests); debugging and unit testing.
+Desirable: GitHub Actions, Postman, integration testing and Windows Server deployment.
+Screening (mandatory): evidence of practical classic ASP.NET MVC/Web API and MySQL work. Pass a practical exercise to fix a Cdefect, amend a MySQL stored procedure, write a unit test and commit the change using Git. Modern .NET / ASP.NET Core experience alone is insufficient.",Entry Level,"Maputo, Maputo, Mozambique",Business Development,2026-11-27,,"The Junior Software Developer is responsable to maintain and enhance, the membership-management system (MMS), under the Technical Lead. Correct defects, implement small features and tests using C, classic ASP.NET and MySQL. Contribute to documentation and controlled releases from the first weeks.
+Responsabilities
+Application Development and Maintenance
+Develop small MMS features from approved requirements.
+Resolve assigned MMS defects and document the fix and.
+Write clear, maintainable code that follows established naming, structure and security standards.
+Maintain ASP.NET MVC/Razor views, Web API 2 controllers and MySQL stored procedures under supervision.
+Testing and Quality Support
+Create and execute unit tests for assigned changes.
+Support regression testing, defect reproduction and verification of corrections.
+Record test evidence and ensure changes are not presented for release without the required checks.
+Escalate failed tests, risks and uncertainties promptly.
+Documentation and Repository Discipline
+Document MMS changes, setup steps and support procedures.
+Use Git/GitHub branches, commits and pull requests.
+Keep repositories organised and ensure work is traceable to an approved request or defect.
+Support preparation and review of database migration scripts and release notes.
+Data and User Support
+Run authorised MySQL queries, validate data and support reporting under supervision.
+Investigate MMS user incidents across UI, API and database.
+Handle production information securely and use only authorised environments and datasets.
+Escalate complex, sensitive or high-impact issues to the Technical Lead.
+Learning and Teamwork
+Learn MMS business rules and apply code-review feedback.
+Participate constructively in planning, peer review and knowledge-sharing sessions.
+Ask for guidance when requirements or technical decisions are unclear.
+Priority deliverables
+First six months: assigned MMS defects and small enhancements delivered and verified.
+Development setup and assigned technical procedures documented.
+All changes traceable in GitHub.
+MySQL scripts and data validation completed under supervision.
+Unit and regression tests improved for assigned components.
+By month 12: independently deliver routine fixes and approved enhancements under review; maintain current documentation and tests.
+
+Degree or diploma in Computer Science, Software Engineering, Information Systems, Computing or a related field.
+Evidence of practical coding ability through academic, internship, personal or professional projects.
+Experience
+Minimum 1 year of practical software-development experience (including relevant internships) using classic ASP.NET and MySQL.
+Evidence of developing or maintaining a working web application using the mandatory technologies below.
+Mandatory technical skills
+Professional proficiency in Portuguese; working English is an advantage.
+C, .NET Framework 4.6/4.8 (classic ASP.NET), ASP.NET MVC 5, Razor, ASP.NET Web API 2, REST APIs, JSON and working knowledge of JWT.
+MySQL: SQL joins, CRUD, transactions and ability to read and modify stored procedures; ADO.NET / MySql.Data.
+JavaScript, jQuery, HTML, CSS, Bootstrap; Visual Studio, NuGet, basic MSBuild and IIS / IIS Express.
+Git / GitHub (branches, commits and pull requests); debugging and unit testing.
+Desirable: GitHub Actions, Postman, integration testing and Windows Server deployment.
+Screening (mandatory): evidence of practical classic ASP.NET MVC/Web API and MySQL work. Pass a practical exercise to fix a Cdefect, amend a MySQL stored procedure, write a unit test and commit the change using Git. Modern .NET / ASP.NET Core experience alone is insufficient.",https://jobs.smartrecruiters.com/SGS/744000163997004-junior-software-developer?oga=true,,SGS,,Facilities Services,,,,,"SGS Technologies has more than 15 years' experience in the conception, design, implementation and operation of Customs management systems, online information delivery, tools for the production and distribution of international trade statistics, online payment solutions and integration with other systems.
+SGS Technologies representing by Mozambique, Ltd., afilliate (Société Générale de Surveillance) we are the world’s leading testing, inspection and certification company.We are recognized as the global benchmark for sustainability, quality and integrity. Our 98,000 employees operate a network of 2,650 offices and laboratories, working together to enable a better, safer and more interconnected world.
+We are looking for (
+1
+)
+Junior Software Developer
+, under the terms of reference below.
+For more information's, please visit the following websites:
+Moçambique MCNet
+&
+About SGS | SGS",https://jobs.smartrecruiters.com/SGS/744000163997004-junior-software-developer,,,Junior Software Developer,"The Junior Software Developer is responsable to maintain and enhance, the membership-management system (MMS), under the Technical Lead. Correct defects, implement small features and tests using C, classic ASP.NET and MySQL. Contribute to documentation and controlled releases from the first weeks.
+Responsabilities
+Application Development and Maintenance
+Develop small MMS features from approved requirements.
+Resolve assigned MMS defects and document the fix and.
+Write clear, maintainable code that follows established naming, structure and security standards.
+Maintain ASP.NET MVC/Razor views, Web API 2 controllers and MySQL stored procedures under supervision.
+Testing and Quality Support
+Create and execute unit tests for assigned changes.
+Support regression testing, defect reproduction and verification of corrections.
+Record test evidence and ensure changes are not presented for release without the required checks.
+Escalate failed tests, risks and uncertainties promptly.
+Documentation and Repository Discipline
+Document MMS changes, setup steps and support procedures.
+Use Git/GitHub branches, commits and pull requests.
+Keep repositories organised and ensure work is traceable to an approved request or defect.
+Support preparation and review of database migration scripts and release notes.
+Data and User Support
+Run authorised MySQL queries, validate data and support reporting under supervision.
+Investigate MMS user incidents across UI, API and database.
+Handle production information securely and use only authorised environments and datasets.
+Escalate complex, sensitive or high-impact issues to the Technical Lead.
+Learning and Teamwork
+Learn MMS business rules and apply code-review feedback.
+Participate constructively in planning, peer review and knowledge-sharing sessions.
+Ask for guidance when requirements or technical decisions are unclear.
+Priority deliverables
+First six months: assigned MMS defects and small enhancements delivered and verified.
+Development setup and assigned technical procedures documented.
+All changes traceable in GitHub.
+MySQL scripts and data validation completed under supervision.
+Unit and regression tests improved for assigned components.
+By month 12: independently deliver routine fixes and approved enhancements under review; maintain current documentation and tests.
+
+Degree or diploma in Computer Science, Software Engineering, Information Systems, Computing or a related field.
+Evidence of practical coding ability through academic, internship, personal or professional projects.
+Experience
+Minimum 1 year of practical software-development experience (including relevant internships) using classic ASP.NET and MySQL.
+Evidence of developing or maintaining a working web application using the mandatory technologies below.
+Mandatory technical skills
+Professional proficiency in Portuguese; working English is an advantage.
+C, .NET Framework 4.6/4.8 (classic ASP.NET), ASP.NET MVC 5, Razor, ASP.NET Web API 2, REST APIs, JSON and working knowledge of JWT.
+MySQL: SQL joins, CRUD, transactions and ability to read and modify stored procedures; ADO.NET / MySql.Data.
+JavaScript, jQuery, HTML, CSS, Bootstrap; Visual Studio, NuGet, basic MSBuild and IIS / IIS Express.
+Git / GitHub (branches, commits and pull requests); debugging and unit testing.
+Desirable: GitHub Actions, Postman, integration testing and Windows Server deployment.
+Screening (mandatory): evidence of practical classic ASP.NET MVC/Web API and MySQL work. Pass a practical exercise to fix a Cdefect, amend a MySQL stored procedure, write a unit test and commit the change using Git. Modern .NET / ASP.NET Core experience alone is insufficient.",employer_application_page,,"The Junior Software Developer is responsable to maintain and enhance, the membership-management system (MMS), under the Technical Lead. Correct defects, implement small features and tests using C, classic ASP.NET and…"
